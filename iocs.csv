@@ -1,0 +1,34 @@
+sample,source_file,email_date,type,indicator,context,confidence,action
+1,sample-2931.eml,2023-10-17,domain,nertynedpoli[.]co,Return-Path domain and name given by the sending server,High,Block
+1,sample-2931.eml,2023-10-17,domain,78prni3xfg[.]com,Random-looking From domain,High,Block
+1,sample-2931.eml,2023-10-17,ip,89[.]144[.]9[.]88,Server that sent the email,Medium,Block
+1,sample-2931.eml,2023-10-17,email,assistant[.]supp0rt[.]acc0unt[@]gmail[.]com,Collects the victim's reply,High,Block
+1,sample-2931.eml,2023-10-17,domain,thebandalisty[.]com,Hosts the tracking image,Medium,Block
+2,sample-7218.eml,2023-04-02,domain,evidencehquietlybm[.]com,Sending server name and DKIM domain,High,Block
+2,sample-7218.eml,2023-04-02,ip,170[.]187[.]181[.]7,Server that sent the email,Medium,Block
+2,sample-7218.eml,2023-04-02,url,hxxps://i-6otvybu4aq-rj[.]a[.]run[.]app/nf/,Link behind the update button,High,Block
+3,sample-7247.eml,2025-06-02,domain,na3-2494816330289057780140[.]netlify[.]app,Host of the link page,High,Block
+3,sample-7247.eml,2025-06-02,url,hxxps://na3-2494816330289057780140[.]netlify[.]app/QFTHOgC.html,Link behind REVIEW DOCUMENT; recipient address removed from the end,High,Block
+3,sample-7247.eml,2025-06-02,domain,dispatcher[.]tdotperformance[.]ca,Tracking image; may belong to an unrelated company,Low,Monitor
+3,sample-7247.eml,2025-06-02,ip,54[.]240[.]27[.]22,"Amazon SES mail server, shared by many customers",Low,Do not block
+4,sample-8777.eml,2026-01-29,domain,securdeutsh[.]com,"Imitation domain, also used as dhl.de.securdeutsh.com",High,Block
+4,sample-8777.eml,2026-01-29,domain,otkxzsib[.]onmicrosoft[.]com,Microsoft 365 tenant the email was relayed through,High,Block
+4,sample-8777.eml,2026-01-29,ip,92[.]113[.]149[.]72,Server that first sent the email,Medium,Block
+4,sample-8777.eml,2026-01-29,url,hxxps://share[.]google/itkvLinEEr91BIf6T,Real target of the link shown as dhl.de,High,Block
+5,sample-1602.eml,2026-08-31,domain,fls-a29a98c2-ee2b-4bc3-8f93-3b6e5a7c6f8a[.]laravel[.]cloud,Host of the link page,High,Block
+5,sample-1602.eml,2026-08-31,url,hxxps://fls-a29a98c2-ee2b-4bc3-8f93-3b6e5a7c6f8a[.]laravel[.]cloud/net.html,Link behind Keep My Same Password; recipient address removed from the end,High,Block
+5,sample-1602.eml,2026-08-31,email,alarts-notications[@]plugandplay[.]co[.]id,Sender address,High,Block
+5,sample-1602.eml,2026-08-31,domain,plugandplay[.]co[.]id,Sender domain; may be a real company whose mail account was misused,Medium,Monitor
+5,sample-1602.eml,2026-08-31,ip,154[.]194[.]50[.]125,Computer that handed the email to Google,Medium,Block
+6,sample-1970.eml,2026-08-17,email,tukurkasimu76[@]gmail[.]com,Sender address,High,Block
+6,sample-1970.eml,2026-08-17,phone,858-308-4505,Fake PayPal security number,High,Block
+6,sample-1970.eml,2026-08-17,ip,52[.]12[.]181[.]101,Amazon cloud server that handed the email to Gmail; such addresses get reused,Low,Monitor
+7,sample-11740.eml,2023-07-16,sha256,270d25167b0016f8a2995fe089ba77da6ebe657619db3c80411a470de52bd6b1,Amazon-L6Z18.pdf,High,Block
+7,sample-11740.eml,2023-07-16,md5,ec6a7144dd390dca71ee67eb93f42d45,Amazon-L6Z18.pdf,High,Block
+7,sample-11740.eml,2023-07-16,url,hxxps://script[.]google[.]com/macros/s/AKfycbwywv_8XOZvZB_JcCVAoi5UdH3-OHR2T9yppgriNFz-ePEpRJDiOZsAHSSzsPphEOMTog/exec,Link inside the PDF,High,Block
+7,sample-11740.eml,2023-07-16,email,noreply-aprmeacc-2430384005[@]studiozp[.]com[.]mx,Sender address,High,Block
+7,sample-11740.eml,2023-07-16,domain,studiozp[.]com[.]mx,Sender domain; may be a real company whose mail account was misused,Medium,Monitor
+8,sample-4327.eml,2024-02-19,domain,critical-update[.]com,"Imitation domain, used as ledger.critical-update.com",High,Block
+8,sample-4327.eml,2024-02-19,url,hxxps://ledger[.]critical-update[.]com,Real target of Upgrade to latest version,High,Block
+8,sample-4327.eml,2024-02-19,domain,canix[.]com,Sender domain; probably a real company whose Mailchimp account was misused,Medium,Monitor
+8,sample-4327.eml,2024-02-19,ip,198[.]2[.]183[.]158,"Mailchimp mail server, shared by many customers",Low,Do not block
